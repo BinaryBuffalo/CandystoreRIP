@@ -1,7 +1,5 @@
 ARTIC Candy Store Copy is a front-end web project designed to replicate a modern, responsive e-commerce interface for a candy shop. This project focuses on clean design, fluid layouts, and vanilla JavaScript functionality without relying on heavy frameworks.
 
-🚀 Live Demo & Concept
-(Add your live link here if you have one, or delete this line)
 
 📖 Project Overview
 This repository contains a static, client-side application built using Vanilla HTML5, CSS (Tailwind), and JavaScript. It demonstrates how to build a fully functional UI that adapts to any device, handling user interactions and layout shifts purely through native web technologies.
